@@ -1,6 +1,6 @@
 ---
 eyebrow: Writing
-heading: Essays, field notes & educational writing taimoor
+heading: Hello World
 intro: A working notebook — research insights, lessons from teaching, and essays
   that try to make the science of animals legible to anyone who will sit still
   long enough to read.
