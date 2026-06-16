@@ -4,8 +4,10 @@ export const seo = {
   defaultDescription:
     "Academic site of Dr. Muhammad Tariq Zahid — research in molecular biology, microbial bioremediation, ecotoxicology and bioenergy at Government College University Lahore.",
   author: "Muhammad Tariq Zahid",
-  ogImage:
-    "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ef26250a-701f-4cba-9490-0df0881d153f/id-preview-27d4022f--55ac323c-3b0f-4e4b-9693-f25bcded34eb.lovable.app-1781610321194.png",
+  // Replace this with your own Open Graph image (absolute URL required for social crawlers).
+  // e.g. "/assets/portrait.jpeg" for a relative reference (not ideal for OG),
+  // or upload to a CDN and paste the URL here.
+  ogImage: "",
   twitterCard: "summary_large_image" as const,
   pages: {
     home: {
