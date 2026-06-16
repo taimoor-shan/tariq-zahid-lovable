@@ -13,16 +13,21 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "../components/SiteHeader";
 import { SiteFooter } from "../components/SiteFooter";
+import { getSiteConfig, getSEO } from "../lib/content/getSiteConfig";
 
+const { errors } = getSiteConfig();
+const seo = getSEO();
 
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
+        <h2 className="mt-4 text-xl font-semibold text-foreground">
+          {errors.notFound.heading}
+        </h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
+          {errors.notFound.body}
         </p>
         <div className="mt-6">
           <Link
@@ -48,10 +53,10 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
+          {errors.generic.heading}
         </h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
+          {errors.generic.body}
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
@@ -80,32 +85,26 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Dr. Tariq Zahid — Zoologist, Researcher & Educator" },
-      {
-        name: "description",
-        content:
-          "Personal academic site of Dr. Tariq Zahid — research, publications, fieldwork and writing on zoology, biodiversity and animal ecology.",
-      },
-      { name: "author", content: "Tariq Zahid" },
-      { property: "og:title", content: "Dr. Tariq Zahid — Zoologist, Researcher & Educator" },
-      {
-        property: "og:description",
-        content:
-          "Research, publications, fieldwork and writing on zoology and biodiversity.",
-      },
+      { title: seo.defaultTitle },
+      { name: "description", content: seo.defaultDescription },
+      { name: "author", content: seo.author },
+      { property: "og:title", content: seo.defaultTitle },
+      { property: "og:description", content: seo.defaultDescription },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Dr. Tariq Zahid — Zoologist, Researcher & Educator" },
-      { name: "description", content: "Professor's Digital Hub is a professional academic website for showcasing research, publications, and expertise." },
-      { property: "og:description", content: "Professor's Digital Hub is a professional academic website for showcasing research, publications, and expertise." },
-      { name: "twitter:description", content: "Professor's Digital Hub is a professional academic website for showcasing research, publications, and expertise." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ef26250a-701f-4cba-9490-0df0881d153f/id-preview-27d4022f--55ac323c-3b0f-4e4b-9693-f25bcded34eb.lovable.app-1781610321194.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ef26250a-701f-4cba-9490-0df0881d153f/id-preview-27d4022f--55ac323c-3b0f-4e4b-9693-f25bcded34eb.lovable.app-1781610321194.png" },
+      { name: "twitter:card", content: seo.twitterCard },
+      { name: "twitter:title", content: seo.defaultTitle },
+      { name: "twitter:description", content: seo.defaultDescription },
+      { property: "og:image", content: seo.ogImage },
+      { name: "twitter:image", content: seo.ogImage },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossOrigin: "anonymous",
+      },
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap",
@@ -147,4 +146,3 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
-

@@ -1,0 +1,10 @@
+export { getProfile } from "./getProfile";
+export { getResearch } from "./getResearch";
+export { getProjects } from "./getProjects";
+export { getPublications } from "./getPublications";
+export { getAwards } from "./getAwards";
+export { getBlogPosts } from "./getBlogPosts";
+export { getResources } from "./getResources";
+export { getContact } from "./getContact";
+export { getNavigation } from "./getNavigation";
+export { getSiteConfig, getSEO } from "./getSiteConfig";

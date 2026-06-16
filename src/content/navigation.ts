@@ -1,0 +1,38 @@
+export const navigation = {
+  siteTitle: "Dr. Tariq Zahid",
+  tagline: "Zoology · Research",
+  ctaButton: "Collaborate",
+  navItems: [
+    { to: "/", label: "Home" },
+    { to: "/about", label: "About" },
+    { to: "/research", label: "Research" },
+    { to: "/publications", label: "Publications" },
+    { to: "/blog", label: "Writing" },
+    { to: "/contact", label: "Contact" },
+  ],
+  footerNav: [
+    { to: "/about", label: "Biography & CV" },
+    { to: "/research", label: "Research & Projects" },
+    { to: "/publications", label: "Publications" },
+    { to: "/blog", label: "Writing & Field Notes" },
+    { to: "/contact", label: "Contact" },
+  ],
+  labels: {
+    exploreResearch: "Explore Research",
+    publications: "Publications",
+    readMore: "Read more →",
+    viewAll: "View all →",
+    continueReading: "Continue reading →",
+    browse: "Browse →",
+    goHome: "Go home",
+    tryAgain: "Try again",
+    subscribe: "Subscribe",
+    sendMessage: "Send message",
+    featured: "Featured",
+  },
+  footerSectionLabels: {
+    correspondence: "Correspondence",
+    navigation: "Navigation",
+    profiles: "Profiles",
+  },
+};

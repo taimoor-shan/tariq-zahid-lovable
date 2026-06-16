@@ -1,24 +1,18 @@
 import { Link } from "@tanstack/react-router";
-
-const navItems = [
-  { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
-  { to: "/research", label: "Research" },
-  { to: "/publications", label: "Publications" },
-  { to: "/blog", label: "Writing" },
-  { to: "/contact", label: "Contact" },
-] as const;
+import { getNavigation } from "@/lib/content/getNavigation";
 
 export function SiteHeader() {
+  const { siteTitle, tagline, ctaButton, navItems } = getNavigation();
+
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur">
       <div className="container-prose flex h-16 items-center justify-between">
         <Link to="/" className="group flex items-baseline gap-2">
           <span className="font-serif text-lg font-semibold tracking-tight text-ink">
-            Dr. Tariq Zahid
+            {siteTitle}
           </span>
           <span className="hidden text-[0.7rem] uppercase tracking-[0.18em] text-muted-foreground sm:inline">
-            Zoology · Research
+            {tagline}
           </span>
         </Link>
         <nav className="hidden items-center gap-7 md:flex">
@@ -40,7 +34,7 @@ export function SiteHeader() {
           to="/contact"
           className="hidden rounded-sm border border-ink px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-ink transition-colors hover:bg-ink hover:text-paper md:inline-block"
         >
-          Collaborate
+          {ctaButton}
         </Link>
       </div>
       {/* mobile nav */}
