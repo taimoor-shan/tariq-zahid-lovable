@@ -47,6 +47,42 @@ Module-scope `process.env` reads return `undefined` on Cloudflare Workers. Alway
 - `src/lib/lovable-error-reporting.ts` — Reports errors from React error boundaries to Lovable's error telemetry.
 - The root route defines both `notFoundComponent` (404) and `errorComponent` (boundary).
 
+### Content layer (markdown-driven)
+
+All site copy lives as structured TypeScript objects in `src/content/` — **no hardcoded strings in components, no CMS**:
+
+| File | What it holds |
+|---|---|
+| `src/content/profile.ts` | Hero, portrait, stats, highlights, quote |
+| `src/content/navigation.ts` | Nav items, footer nav, UI labels |
+| `src/content/site.ts` | Section headings, footer, error-page copy |
+| `src/content/seo.ts` | Per-page meta/OG/Twitter tags |
+| `src/content/research.ts` | Research interests & descriptions |
+| `src/content/projects.ts` | Funded projects |
+| `src/content/publications.ts` | Peer-reviewed papers, book chapters, reports |
+| `src/content/awards.ts` | Awards & recognitions |
+| `src/content/blog.ts` | Blog posts |
+| `src/content/resources.ts` | Resource links |
+| `src/content/contact.ts` | Contact info & social profiles |
+| `src/content/conferences.ts` | Conference presentations |
+
+Each content file is a plain object export. Access is through thin getter helpers in `src/lib/content/`:
+
+```ts
+// Example: src/lib/content/getProfile.ts
+import { profile } from "@/content/profile";
+export function getProfile() { return profile; }
+```
+
+`src/lib/content/index.ts` re-exports all getters. Components import from `@/lib/content`:
+
+```ts
+import { getProfile, getNavigation } from "@/lib/content";
+const profile = getProfile();
+```
+
+To edit site copy, change the relevant file in `src/content/` — components need no changes.
+
 ### UI
 
 - shadcn/ui components live in `src/components/ui/` with the `new-york` style variant.

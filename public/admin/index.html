@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Content Manager</title>
+</head>
+<body>
+  <script>
+    // Must be set BEFORE the CMS script loads so auto-init is skipped.
+    window.CMS_MANUAL_INIT = true;
+  </script>
+  <script src="https://unpkg.com/decap-cms@^3/dist/decap-cms.js"></script>
+  <script>
+    // Manual init — fetches /admin/config.yml (served by Vite in dev,
+    // by the platform as a static asset in production).
+    window.CMS.init();
+  </script>
+</body>
+</html>

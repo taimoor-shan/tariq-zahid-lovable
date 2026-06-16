@@ -1,0 +1,3 @@
+---
+heading: "Funded research projects"
+---

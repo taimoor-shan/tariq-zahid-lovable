@@ -1,0 +1,189 @@
+# Decap CMS Configuration — All collections
+# Uses Decap CMS v3 schema: file-based collections use `files` (array), not `file`.
+
+local_backend: true
+
+backend:
+  name: github
+  repo: taimoor-shan/tariq-zahid-lovable
+  branch: decap
+
+media_folder: public/assets
+public_folder: /assets
+
+collections:
+  - name: blog
+    label: "Blog Settings"
+    files:
+      - name: blog
+        label: "Blog Settings"
+        file: "content/blog.md"
+        editor:
+          preview: false
+        fields:
+          - { name: eyebrow, label: "Eyebrow", widget: string }
+          - { name: heading, label: "Heading", widget: string }
+          - { name: intro, label: "Intro", widget: text }
+          - label: "Newsletter"
+            name: newsletter
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Eyebrow", widget: string }
+              - { name: heading, label: "Heading", widget: string }
+              - { name: body, label: "Body", widget: text }
+              - { name: inputPlaceholder, label: "Placeholder", widget: string }
+
+  - name: blog-posts
+    label: "Blog Posts"
+    label_singular: "Blog Post"
+    folder: content/blog-posts/
+    create: true
+    identifier_field: slug
+    slug: "{{fields.slug}}"
+    summary: "{{fields.title}} — {{fields.dateDisplay}}"
+    fields:
+      - { name: slug, label: "Slug", widget: string, hint: "URL-safe unique identifier, e.g. my-blog-post" }
+      - { name: date, label: "Date (ISO)", widget: datetime, format: "YYYY-MM-DD", hint: "Used for sorting. Format: 2026-05-01" }
+      - { name: dateDisplay, label: "Display Date", widget: string, hint: "Shown on the site, e.g. May 2026" }
+      - { name: category, label: "Category", widget: string, hint: "e.g. Field Notes, Essay, Teaching" }
+      - { name: title, label: "Title", widget: string }
+      - { name: excerpt, label: "Excerpt", widget: text }
+      - { name: read, label: "Read Time", widget: string, hint: "e.g. 9 min read" }
+      - { name: body, label: "Body", widget: markdown, required: false }
+
+  - name: publications
+    label: "Publications Settings"
+    files:
+      - name: publications
+        label: "Publications Settings"
+        file: "content/publications.md"
+        editor:
+          preview: false
+        fields:
+          - { name: eyebrow, label: "Eyebrow", widget: string }
+          - { name: heading, label: "Heading", widget: string }
+          - { name: googleScholarUrl, label: "Google Scholar URL", widget: string }
+          - { name: orcidUrl, label: "ORCID URL", widget: string }
+          - { name: googleScholarLabel, label: "Google Scholar Label", widget: string }
+          - { name: orcidLabel, label: "ORCID Label", widget: string }
+
+  - name: publications-list
+    label: "Publications"
+    label_singular: "Publication"
+    folder: content/publications-list/
+    create: true
+    identifier_field: slug
+    slug: "{{fields.slug}}"
+    summary: "{{fields.title}} ({{fields.year}})"
+    fields:
+      - { name: slug, label: "Slug", widget: string, hint: "URL-safe unique identifier" }
+      - { name: year, label: "Year", widget: number, value_type: int }
+      - { name: type, label: "Type", widget: select, options: ["Article", "Chapter", "Report", "Review"] }
+      - { name: authors, label: "Authors", widget: text }
+      - { name: title, label: "Title", widget: text }
+      - { name: venue, label: "Venue", widget: text }
+
+  - name: research
+    label: "Research Settings"
+    files:
+      - name: research
+        label: "Research Settings"
+        file: "content/research.md"
+        editor:
+          preview: false
+        fields:
+          - { name: eyebrow, label: "Eyebrow", widget: string }
+          - { name: heading, label: "Heading", widget: string }
+          - { name: intro, label: "Intro", widget: text }
+          - { name: interestsHeading, label: "Interests Heading", widget: string }
+          - { name: collaborationEyebrow, label: "Collaboration Eyebrow", widget: string }
+          - { name: collaborationHeading, label: "Collaboration Heading", widget: string }
+          - { name: collaborationBody, label: "Collaboration Body", widget: text }
+
+  - name: research-interests
+    label: "Research Interests"
+    label_singular: "Research Interest"
+    folder: content/research-interests/
+    create: true
+    identifier_field: slug
+    slug: "{{fields.slug}}"
+    summary: "{{fields.title}}"
+    fields:
+      - { name: slug, label: "Slug", widget: string }
+      - { name: title, label: "Title", widget: string }
+      - { name: body, label: "Body", widget: text }
+
+  - name: projects
+    label: "Projects Settings"
+    files:
+      - name: projects
+        label: "Projects Settings"
+        file: "content/projects.md"
+        editor:
+          preview: false
+        fields:
+          - { name: heading, label: "Heading", widget: string }
+
+  - name: projects-list
+    label: "Funded Projects"
+    label_singular: "Project"
+    folder: content/projects-list/
+    create: true
+    identifier_field: slug
+    slug: "{{fields.slug}}"
+    summary: "{{fields.title}}"
+    fields:
+      - { name: slug, label: "Slug", widget: string }
+      - { name: status, label: "Status", widget: select, options: ["Active", "Recent"] }
+      - { name: year, label: "Year", widget: string }
+      - { name: title, label: "Title", widget: string }
+      - { name: body, label: "Body", widget: text }
+      - { name: funders, label: "Funders", widget: string }
+
+  - name: awards
+    label: "Awards Settings"
+    files:
+      - name: awards
+        label: "Awards Settings"
+        file: "content/awards.md"
+        editor:
+          preview: false
+        fields:
+          - { name: eyebrow, label: "Eyebrow", widget: string }
+          - { name: membershipsEyebrow, label: "Memberships Eyebrow", widget: string, required: false }
+
+  - name: awards-list
+    label: "Awards"
+    label_singular: "Award"
+    folder: content/awards-list/
+    create: true
+    identifier_field: slug
+    slug: "{{fields.slug}}"
+    summary: "{{fields.text}}"
+    fields:
+      - { name: slug, label: "Slug", widget: string }
+      - { name: text, label: "Text", widget: text }
+
+  - name: resources
+    label: "Resources Settings"
+    files:
+      - name: resources
+        label: "Resources Settings"
+        file: "content/resources.md"
+        editor:
+          preview: false
+        fields:
+          - { name: heading, label: "Heading", widget: string }
+
+  - name: resources-list
+    label: "Resources"
+    label_singular: "Resource"
+    folder: content/resources-list/
+    create: true
+    identifier_field: slug
+    slug: "{{fields.slug}}"
+    summary: "{{fields.title}}"
+    fields:
+      - { name: slug, label: "Slug", widget: string }
+      - { name: title, label: "Title", widget: string }
+      - { name: body, label: "Body", widget: text }
