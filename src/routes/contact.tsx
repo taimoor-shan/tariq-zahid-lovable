@@ -29,9 +29,7 @@ function ContactPage() {
     <div className="container-prose py-20">
       <header className="max-w-3xl">
         <p className="eyebrow">{contactData.eyebrow}</p>
-        <h1 className="mt-4 font-serif text-4xl text-ink md:text-5xl">
-          {contactData.heading}
-        </h1>
+        <h1 className="mt-4 font-serif text-4xl text-ink md:text-5xl">{contactData.heading}</h1>
         <p className="mt-6 text-lg text-ink-soft">{contactData.intro}</p>
       </header>
 
@@ -138,16 +136,12 @@ function ContactPage() {
 
       <section className="mt-24">
         <span className="rule-divider" />
-        <h2 className="mt-4 font-serif text-3xl text-ink">
-          {resourcesData.heading}
-        </h2>
+        <h2 className="mt-4 font-serif text-3xl text-ink">{resourcesData.heading}</h2>
         <div className="mt-10 grid gap-px overflow-hidden border border-border bg-border md:grid-cols-3">
           {resourcesData.list.map((r) => (
             <div key={r.id} className="bg-card p-8">
               <h3 className="font-serif text-lg text-ink">{r.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-                {r.body}
-              </p>
+              <p className="mt-3 text-sm leading-relaxed text-ink-soft">{r.body}</p>
               <a
                 href="#"
                 className="mt-4 inline-block text-xs font-semibold uppercase tracking-[0.14em] text-accent hover:underline"
@@ -162,13 +156,7 @@ function ContactPage() {
   );
 }
 
-function Field({
-  label,
-  children,
-}: {
-  label: string;
-  children: React.ReactNode;
-}) {
+function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <label className="block">
       <span className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-soft">

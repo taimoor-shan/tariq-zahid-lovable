@@ -7,39 +7,39 @@ export interface ResearchInterest {
 
 export const research = {
   eyebrow: "Research",
-  heading: "Long-term, place-based science on the animals of South Asia.",
+  heading: "Molecular approaches to environmental and biological challenges.",
   intro:
-    "My lab works at the intersection of behaviour, ecology and conservation — combining patient field observation with molecular tools to ask how animals are adapting (or failing to adapt) to a rapidly changing region.",
+    "My laboratory applies molecular biology, microbiology, and biochemical tools to investigate environmental pollutants, microbial degradation pathways, and the toxicological effects of contaminants on living systems — with the aim of developing sustainable bioremediation and bioenergy solutions.",
   interestsHeading: "Research interests",
   interests: [
     {
-      id: "behavioural-ecology",
-      slug: "behavioural-ecology",
-      title: "Behavioural ecology",
-      body: "Foraging strategies, social structure and cognition in small mammals and insects, studied through long-term field observation and experimental design.",
+      id: "molecular-biology",
+      slug: "molecular-biology",
+      title: "Molecular biology",
+      body: "Investigating the molecular mechanisms underlying gene expression, protein function, and metabolic pathways in microorganisms, with applications in environmental biotechnology and pollutant degradation.",
     },
     {
-      id: "biodiversity-systematics",
-      slug: "biodiversity-systematics",
-      title: "Biodiversity & systematics",
-      body: "Documenting cryptic species, integrating morphology with molecular markers to revise regional taxonomies in poorly-studied groups.",
+      id: "microbial-bioremediation",
+      slug: "microbial-bioremediation",
+      title: "Microbial bioremediation & bioenergy",
+      body: "Characterising microbial communities and their enzymatic machinery for the degradation of textile dyes, heavy metals, and pharmaceutical contaminants — alongside metabolic engineering for sustainable bioenergy production.",
     },
     {
-      id: "conservation-biology",
-      slug: "conservation-biology",
-      title: "Conservation biology",
-      body: "Community-based approaches to protecting wetlands, mangroves and pollinator habitats under climate stress.",
+      id: "molecular-ecotoxicology",
+      slug: "molecular-ecotoxicology",
+      title: "Molecular ecotoxicology",
+      body: "Using molecular biomarkers and omics approaches to assess the impact of environmental contaminants at the cellular level, informing ecological risk assessment and regulatory decisions.",
     },
     {
-      id: "science-education",
-      slug: "science-education",
-      title: "Science education",
-      body: "Designing inquiry-based curricula in field biology, and training early-career researchers in ethical, rigorous methodology.",
+      id: "eukaryotic-microbiology",
+      slug: "eukaryotic-microbiology",
+      title: "Eukaryotic microbiology",
+      body: "Studying the molecular biology and ecology of eukaryotic microorganisms — including ciliated protozoa and free-living amoebae — with implications for environmental health and biotechnology.",
     },
   ] as ResearchInterest[],
   collaboration: {
     eyebrow: "Collaborations",
     heading: "Open to collaboration & graduate supervision",
-    body: "I welcome inquiries from prospective MPhil and PhD students, visiting researchers, and field partners working on biodiversity, behaviour and conservation in South Asia or comparable systems.",
+    body: "I welcome inquiries from prospective MPhil and PhD students, postdoctoral researchers, and collaborators working in molecular biology, microbial bioremediation, ecotoxicology, or related areas. My laboratory at the Institute of Zoology, GCU Lahore, is equipped for molecular and microbiological research.",
   },
 };

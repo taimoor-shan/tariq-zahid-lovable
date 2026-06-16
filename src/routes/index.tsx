@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import portrait from "@/assets/portrait.jpg";
+import portrait from "@/assets/portrait.jpeg";
 import research1 from "@/assets/research-1.jpg";
 import { getProfile } from "@/lib/content/getProfile";
 import { getNavigation } from "@/lib/content/getNavigation";
@@ -37,21 +37,15 @@ function HomePage() {
               {showHighlight ? (
                 <>
                   {profile.hero.title.slice(0, highlightIdx)}
-                  <span className="italic text-accent">
-                    {" "}
-                    {profile.hero.titleHighlight}{" "}
-                  </span>
-                  {profile.hero.title.slice(
-                    highlightIdx + profile.hero.titleHighlight.length
-                  )}
+                  <span className="italic text-accent"> {profile.hero.titleHighlight} </span>
+                  {profile.hero.title.slice(highlightIdx + profile.hero.titleHighlight.length)}
                 </>
               ) : (
                 profile.hero.title
               )}
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-ink-soft">
-              I am <strong className="text-ink">{profile.name}</strong>,{" "}
-              {profile.hero.bio}
+              I am <strong className="text-ink">{profile.name}</strong>, {profile.hero.bio}
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -120,12 +114,8 @@ function HomePage() {
           {profile.highlights.map((h) => (
             <article key={h.title} className="bg-card p-8">
               <p className="eyebrow">{h.eyebrow}</p>
-              <h3 className="mt-4 font-serif text-xl leading-snug text-ink">
-                {h.title}
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-                {h.body}
-              </p>
+              <h3 className="mt-4 font-serif text-xl leading-snug text-ink">{h.title}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-ink-soft">{h.body}</p>
               <Link
                 to={h.to}
                 className="mt-5 inline-block text-xs font-semibold uppercase tracking-[0.14em] text-accent hover:underline"

@@ -1,17 +1,15 @@
 export const site = {
   sections: {
-    highlightsHeading: "In the lab & in the field",
+    highlightsHeading: "Research & Discovery",
     appointmentsHeading: "Appointments & Education",
   },
   footer: {
     department: "Department of Zoology",
-    address: [
-      "Faculty of Biological Sciences",
-      "Government College University of Lahore , Pakistan",
-    ],
-    officeHours: "Office Hours: Tue & Thu, 14:00–16:00",
-    copyrightTemplate: "© {year} Tariq Zahid. All rights reserved.",
-    quote: "“To study an animal is to read a page of the world.”",
+    address: ["Faculty of Biological Sciences", "Government College University Lahore, Pakistan"],
+    officeHours: "Office: Institute of Zoology, GCU Lahore",
+    copyrightTemplate: "© {year} Muhammad Tariq Zahid. All rights reserved.",
+    quote:
+      "“Understanding life at the molecular level unlocks solutions to the environmental challenges of our time.”",
   },
   errors: {
     notFound: {

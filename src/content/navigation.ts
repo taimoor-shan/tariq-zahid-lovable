@@ -1,6 +1,6 @@
 export const navigation = {
   siteTitle: "Dr. Tariq Zahid",
-  tagline: "Zoology · Research",
+  tagline: "Molecular Biology · Environmental Research",
   ctaButton: "Collaborate",
   navItems: [
     { to: "/", label: "Home" },
@@ -14,7 +14,7 @@ export const navigation = {
     { to: "/about", label: "Biography & CV" },
     { to: "/research", label: "Research & Projects" },
     { to: "/publications", label: "Publications" },
-    { to: "/blog", label: "Writing & Field Notes" },
+    { to: "/blog", label: "Writing & Blog" },
     { to: "/contact", label: "Contact" },
   ],
   labels: {

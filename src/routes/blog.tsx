@@ -26,9 +26,7 @@ function BlogPage() {
     <div className="container-prose py-20">
       <header className="max-w-3xl">
         <p className="eyebrow">{blogData.eyebrow}</p>
-        <h1 className="mt-4 font-serif text-4xl text-ink md:text-5xl">
-          {blogData.heading}
-        </h1>
+        <h1 className="mt-4 font-serif text-4xl text-ink md:text-5xl">{blogData.heading}</h1>
         <p className="mt-6 text-lg text-ink-soft">{blogData.intro}</p>
       </header>
 
@@ -47,9 +45,7 @@ function BlogPage() {
               {featured.title}
             </Link>
           </h2>
-          <p className="mt-4 text-[1.05rem] leading-relaxed text-ink-soft">
-            {featured.excerpt}
-          </p>
+          <p className="mt-4 text-[1.05rem] leading-relaxed text-ink-soft">{featured.excerpt}</p>
           <Link
             to="/blog"
             className="mt-5 inline-block text-xs font-semibold uppercase tracking-[0.14em] text-accent hover:underline"
@@ -63,9 +59,7 @@ function BlogPage() {
         {rest.map((p) => (
           <li key={p.id} className="grid gap-6 py-10 md:grid-cols-12">
             <div className="md:col-span-3">
-              <p className="text-xs uppercase tracking-[0.14em] text-accent">
-                {p.category}
-              </p>
+              <p className="text-xs uppercase tracking-[0.14em] text-accent">{p.category}</p>
               <p className="mt-3 text-sm text-muted-foreground">{p.date}</p>
               <p className="text-sm text-muted-foreground">{p.read}</p>
             </div>
@@ -75,9 +69,7 @@ function BlogPage() {
                   {p.title}
                 </Link>
               </h3>
-              <p className="mt-3 leading-relaxed text-ink-soft">
-                {p.excerpt}
-              </p>
+              <p className="mt-3 leading-relaxed text-ink-soft">{p.excerpt}</p>
             </div>
           </li>
         ))}
@@ -85,12 +77,8 @@ function BlogPage() {
 
       <section className="mt-20 border border-border bg-secondary/60 p-10">
         <p className="eyebrow">{blogData.newsletter.eyebrow}</p>
-        <h2 className="mt-3 font-serif text-3xl text-ink">
-          {blogData.newsletter.heading}
-        </h2>
-        <p className="mt-3 max-w-xl text-ink-soft">
-          {blogData.newsletter.body}
-        </p>
+        <h2 className="mt-3 font-serif text-3xl text-ink">{blogData.newsletter.heading}</h2>
+        <p className="mt-3 max-w-xl text-ink-soft">{blogData.newsletter.body}</p>
         <form className="mt-6 flex max-w-md flex-col gap-3 sm:flex-row">
           <input
             type="email"

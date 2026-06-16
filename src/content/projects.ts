@@ -9,34 +9,27 @@ export interface Project {
 }
 
 export const projects = {
-  heading: "Ongoing & recent projects",
+  heading: "Funded research projects",
   list: [
     {
-      id: "urban-mammals-indus",
-      slug: "urban-mammals-indus-delta",
+      id: "scorpion-venom-hec",
+      slug: "scorpion-venom-anti-proliferative",
       status: "Active" as const,
-      year: "2024 — 2027",
-      title: "Urban mammals of the Indus delta",
-      body: "A four-year camera-trap and genetic survey of rodents and small carnivores across a gradient from primary forest to dense urban Karachi.",
-      funders: "HEC Pakistan · Royal Society",
+      year: "2022 — Present",
+      title:
+        "Anti-proliferative and apoptogenic potential of peptides and proteins from scorpion venom",
+      body: "Investigating the therapeutic potential of bioactive peptides and proteins isolated from Pakistani scorpion venom, with a focus on anti-cancer activity and molecular characterisation of venom components.",
+      funders: "Higher Education Commission (HEC) Pakistan · PKR 1.79 million",
     },
     {
-      id: "reef-fish-astola",
-      slug: "reef-fish-behaviour-astola",
-      status: "Active" as const,
-      year: "2023 — 2026",
-      title: "Reef fish behaviour at Astola Island",
-      body: "Quantifying how warming sea temperatures alter foraging guilds and territoriality in coral-associated fishes off the Balochistan coast.",
-      funders: "WWF–Pakistan",
-    },
-    {
-      id: "pollinator-atlas-margalla",
-      slug: "pollinator-atlas-margalla-hills",
+      id: "amoeba-drinking-water",
+      slug: "free-living-amoeba-drinking-water-lahore",
       status: "Recent" as const,
-      year: "2020 — 2023",
-      title: "Pollinator atlas of the Margalla Hills",
-      body: "First systematic survey of native bee and butterfly diversity in the Margalla foothills, with an open-access species occurrence dataset.",
-      funders: "Pakistan Science Foundation",
+      year: "2019 — 2022",
+      title:
+        "Prevalence and control of free-living amoeba in drinking water distribution systems of Lahore",
+      body: "Surveying the occurrence and chlorine resistance of free-living amoebae in Lahore's operational drinking water network, assessing public health risks and developing mitigation strategies.",
+      funders: "ORIC — Government College University Lahore · PKR 250,000",
     },
   ] as Project[],
 };

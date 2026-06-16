@@ -25,9 +25,7 @@ function AboutPage() {
     <div className="container-prose py-20">
       <header className="max-w-3xl">
         <p className="eyebrow">{profile.about.eyebrow}</p>
-        <h1 className="mt-4 font-serif text-4xl text-ink md:text-5xl">
-          {profile.about.heading}
-        </h1>
+        <h1 className="mt-4 font-serif text-4xl text-ink md:text-5xl">{profile.about.heading}</h1>
       </header>
 
       <div className="mt-14 grid gap-16 md:grid-cols-12">
@@ -39,9 +37,7 @@ function AboutPage() {
 
         <aside className="md:col-span-5 md:border-l md:border-border md:pl-10">
           <section>
-            <p className="eyebrow">
-              {awardsData.selectedRecognitionsEyebrow}
-            </p>
+            <p className="eyebrow">{awardsData.selectedRecognitionsEyebrow}</p>
             <ul className="mt-4 space-y-3 text-sm text-ink-soft">
               {awardsData.list.map((a) => (
                 <li key={a.id} className="flex gap-3">
@@ -64,9 +60,7 @@ function AboutPage() {
 
       <section className="mt-24">
         <span className="rule-divider" />
-        <h2 className="mt-4 font-serif text-3xl text-ink">
-          {sections.appointmentsHeading}
-        </h2>
+        <h2 className="mt-4 font-serif text-3xl text-ink">{sections.appointmentsHeading}</h2>
         <ol className="mt-10 border-t border-border">
           {profile.timeline.map((t) => (
             <li
@@ -76,12 +70,8 @@ function AboutPage() {
               <span className="text-xs uppercase tracking-[0.14em] text-muted-foreground md:col-span-3">
                 {t.year}
               </span>
-              <span className="font-serif text-lg text-ink md:col-span-5">
-                {t.title}
-              </span>
-              <span className="text-sm text-ink-soft md:col-span-4">
-                {t.place}
-              </span>
+              <span className="font-serif text-lg text-ink md:col-span-5">{t.title}</span>
+              <span className="text-sm text-ink-soft md:col-span-4">{t.place}</span>
             </li>
           ))}
         </ol>

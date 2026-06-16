@@ -7,6 +7,11 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
+  // Force-enable Nitro for deployments outside of Lovable (e.g. Vercel, Cloudflare Pages).
+  // When undefined, the plugin auto-detects Lovable's sandbox and skips Nitro otherwise.
+  // Set to true so Nitro's platform auto-detection (NITRO_PRESET env var, Vercel env, etc.)
+  // kicks in and generates the correct SSR handler for your target.
+  nitro: true,
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this

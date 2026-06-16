@@ -7,11 +7,11 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur">
       <div className="container-prose flex h-16 items-center justify-between">
-        <Link to="/" className="group flex items-baseline gap-2">
-          <span className="font-serif text-lg font-semibold tracking-tight text-ink">
+        <Link to="/" className="group flex flex-col">
+          <span className="font-serif text-lg font-semibold leading-tight tracking-tight text-ink">
             {siteTitle}
           </span>
-          <span className="hidden text-[0.7rem] uppercase tracking-[0.18em] text-muted-foreground sm:inline">
+          <span className="text-[0.65rem] uppercase tracking-[0.18em] text-muted-foreground">
             {tagline}
           </span>
         </Link>

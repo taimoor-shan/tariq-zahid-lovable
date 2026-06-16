@@ -9,7 +9,7 @@ export const contact = {
   eyebrow: "Contact & Resources",
   heading: "Get in touch — or take something with you.",
   intro:
-    "For research collaboration, graduate supervision, conference invitations or media inquiries, please write — I read every message and reply within a working week.",
+    "For research collaboration, graduate supervision (MPhil / PhD), or conference invitations, please write — I welcome inquiries in molecular biology, microbial bioremediation, and environmental toxicology.",
   directChannelsEyebrow: "Direct channels",
   academicProfilesEyebrow: "Academic profiles",
   form: {
@@ -31,16 +31,16 @@ export const contact = {
   channels: [
     {
       label: "Academic email",
-      value: "tariq.zahid@example.edu",
-      href: "mailto:tariq.zahid@example.edu",
+      value: "mtariqzahid@gcu.edu.pk",
+      href: "mailto:mtariqzahid@gcu.edu.pk",
     },
     {
       label: "Office",
-      value: "Room 312, Faculty of Biological Sciences, Government College University Lahore",
+      value: "Institute of Zoology, Government College University Lahore",
     },
     {
       label: "Office hours",
-      value: "Tuesday & Thursday · 14:00 – 16:00 PKT",
+      value: "By appointment — please email to schedule",
     },
   ],
   profiles: [
@@ -48,13 +48,13 @@ export const contact = {
       id: "google-scholar",
       slug: "google-scholar",
       label: "Google Scholar",
-      href: "https://scholar.google.com/",
+      href: "https://scholar.google.com/citations?user=FeacmWcAAAAJ",
     },
     {
       id: "orcid",
       slug: "orcid",
       label: "ORCID",
-      href: "https://orcid.org/",
+      href: "https://orcid.org/0000-0002-0733-4375",
     },
     {
       id: "researchgate",
@@ -65,8 +65,8 @@ export const contact = {
     {
       id: "university-profile",
       slug: "university-profile",
-      label: "University profile",
-      href: "#",
+      label: "GCU Lahore Profile",
+      href: "https://gcu.edu.pk/faculty-profile.php?id=978",
     },
   ] as ContactProfile[],
 };
